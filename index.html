@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>个人简介 | 苹果风格</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">My Profile</div>
+            <ul class="nav-menu">
+                <li><a href="#hero">首页</a></li>
+                <li><a href="#about">关于我</a></li>
+                <li><a href="#skills">技能</a></li>
+                <li><a href="#projects">项目</a></li>
+                <li><a href="#contact">联系方式</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- 英雄区段 -->
+    <section id="hero" class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Hello, I'm <span class="highlight">Designer</span></h1>
+            <p class="hero-subtitle">创意设计师 | 产品思考者 | 技术探索者</p>
+            <p class="hero-description">我致力于创造简洁、优雅且易用的数字产品体验</p>
+            <div class="hero-buttons">
+                <button class="btn btn-primary" onclick="document.getElementById('contact').scrollIntoView({behavior: 'smooth'})">联系我</button>
+                <button class="btn btn-secondary">查看作品</button>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div class="image-placeholder">
+                <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="100" cy="100" r="95" fill="none" stroke="currentColor" stroke-width="2" opacity="0.2"/>
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="currentColor" stroke-width="2" opacity="0.15"/>
+                    <circle cx="100" cy="80" r="25" fill="currentColor" opacity="0.8"/>
+                    <path d="M 75 120 Q 100 140 125 120" stroke="currentColor" stroke-width="3" fill="none" opacity="0.8"/>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section id="about" class="about">
+        <div class="section-container">
+            <h2 class="section-title">关于我</h2>
+            <div class="about-grid">
+                <div class="about-card">
+                    <div class="card-icon">🎨</div>
+                    <h3>设计哲学</h3>
+                    <p>相信简洁是终极的精妙。通过最少的元素传达最多的信息，打造直观易用的用户界面。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">💡</div>
+                    <h3>创意思维</h3>
+                    <p>持续探索新的设计趋势和技术方案，在产品中融入创新的想法和用户洞察。</p>
+                </div>
+                <div class="about-card">
+                    <div class="card-icon">🚀</div>
+                    <h3>执行力</h3>
+                    <p>从概念到成品，严格把控每个细节。确保产品在美观和功能上都达到最高标准。</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 技能 -->
+    <section id="skills" class="skills">
+        <div class="section-container">
+            <h2 class="section-title">我的技能</h2>
+            <div class="skills-grid">
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3>UI/UX 设计</h3>
+                        <span class="skill-level">90%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3>前端开发</h3>
+                        <span class="skill-level">85%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3>产品策略</h3>
+                        <span class="skill-level">80%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-header">
+                        <h3>交互设计</h3>
+                        <span class="skill-level">88%</span>
+                    </div>
+                    <div class="progress-bar">
+                        <div class="progress-fill" style="width: 88%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 项目展示 -->
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <h2 class="section-title">代表作品</h2>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-project">设计稿1</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>产品名称 A</h3>
+                        <p>一款革新性的移动应用，集成了最新的AI技术，为用户提供个性化体验。</p>
+                        <div class="project-tags">
+                            <span class="tag">UI设计</span>
+                            <span class="tag">交互设计</span>
+                            <span class="tag">移动应用</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-project">设计稿2</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>产品名称 B</h3>
+                        <p>企业级SaaS平台，通过简洁的界面设计提升用户生产力。</p>
+                        <div class="project-tags">
+                            <span class="tag">Web设计</span>
+                            <span class="tag">SaaS</span>
+                            <span class="tag">用户体验</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <div class="image-placeholder-project">设计稿3</div>
+                    </div>
+                    <div class="project-info">
+                        <h3>产品名称 C</h3>
+                        <p>品牌视觉系统设计，涵盖从Logo到完整的设计规范。</p>
+                        <div class="project-tags">
+                            <span class="tag">品牌设计</span>
+                            <span class="tag">视觉设计</span>
+                            <span class="tag">设计系统</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 联系方式 -->
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <h2 class="section-title">让我们联系</h2>
+            <p class="contact-subtitle">有任何想法？我很乐意听你分享</p>
+            <div class="contact-grid">
+                <div class="contact-item">
+                    <div class="contact-icon">✉️</div>
+                    <h3>邮箱</h3>
+                    <p>hello@example.com</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">💼</div>
+                    <h3>LinkedIn</h3>
+                    <p>linkedin.com/in/yourprofile</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🐙</div>
+                    <h3>GitHub</h3>
+                    <p>github.com/yourprofile</p>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">🐦</div>
+                    <h3>Twitter</h3>
+                    <p>@yourhandle</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="section-container">
+            <p>&copy; 2026 My Portfolio. 保留所有权利。</p>
+            <p>设计灵感来自 Apple 的设计哲学</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
